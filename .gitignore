@@ -1,0 +1,13 @@
+# CMake build directory
+build/
+
+# Compiled object files and binaries
+*.o
+*.so
+*.a
+arial-player
+
+# Editor and OS files
+.vscode/
+compile_commands.json
+.DS_Store
